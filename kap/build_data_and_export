@@ -23,6 +23,10 @@ echo 'tar xfJ kapcn_data.txz'
 tar xfJ ../kapcn_data.txz
 check_okay
 
+echo 'tar xfJ lo25_data.txz'
+tar xfJ ../lo25_data.txz
+check_okay
+
 echo 'copy AESOPUS_AGSS09.h5'
 cp ../AESOPUS_AGSS09.h5 kap_data
 check_okay
